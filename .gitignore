@@ -1,0 +1,8 @@
+/release-brake
+/release-brake.exe
+*.test
+coverage.out
+.env*
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "api": 1,
+    "checkout": 200
+  },
+  "canary": {
+    "api": 3,
+    "checkout": 300
+  },
+  "allowance": 10,
+  "percent": 25
+}
